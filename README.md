@@ -1,3 +1,16 @@
+# StayFinder (example app)
+
+**Great stays under your budget.** Search 5,500 real Airbnb listings by city or neighborhood, set a max price, save favorites to a trip list, and book a night. The database guarantees that two guests can never book the same night.
+
+- **User:** a budget traveler
+- **Features:** price filter and sorting; a saved trip list (writes to the database)
+- **Database challenge:** no double booking. A unique index on (listing, night) makes MongoDB refuse the second booking, even when two people click at the same instant. Try the "Two guests click Book at the same moment" button.
+- **Built with:** GitHub Copilot (Agent mode), Node + Express, MongoDB Atlas
+
+This is the example for INFO 430 Milestone 5. The starter you build from is on the `final-app` branch. The rest of this README is the starter's.
+
+---
+
 # Your app on real data
 
 Build a working web app on 5,500 real Airbnb listings (photos, prices, reviews, neighborhoods).
