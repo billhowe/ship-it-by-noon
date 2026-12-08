@@ -3,7 +3,7 @@
 Build a working web app on 5,500 real Airbnb listings (photos, prices, reviews, neighborhoods).
 You bring the idea. An AI agent writes the code. Everything runs in your browser: nothing to install, no VPN.
 
-## 1. Get your own copy and a codespace
+## Setup A: get your own copy and a codespace
 
 Goal: your team has its own copy of this repository, and you have it open in a GitHub Codespace (VS Code in your browser).
 - Use this repository as a template (button at the top of this page) to make your team's copy. Make it Public: it goes on your resume. Add your teammates as collaborators.
@@ -12,7 +12,7 @@ Goal: your team has its own copy of this repository, and you have it open in a G
 
 **Checkpoint:** VS Code is open in your browser and the terminal has finished `npm install`.
 
-## 2. Connect to the class database
+## Setup B: connect to the class database
 
 Goal: the app can reach the class MongoDB.
 - Copy `.env.example` to a new file named `.env`. Replace `PASSWORD` with the class password (Canvas, Course Schedule page) and fill in `TEAM` (for example `team07`).
@@ -20,7 +20,7 @@ Goal: the app can reach the class MongoDB.
 
 **Checkpoint:** green **Connected**, plus a list of collections.
 
-## 3. Step 1: the base app
+## Step 1: the base app
 
 Goal: an AI agent builds your first page. Open Copilot's chat in VS Code and give it this prompt. Make sure it is allowed to edit files and run commands; if it only answers in text, ask it (or its settings) to act as an agent.
 
@@ -30,12 +30,12 @@ Goal: an AI agent builds your first page. Open Copilot's chat in VS Code and giv
 
 Stuck anywhere? Paste exactly what you see (the error, or a description of the screen) into the chat and ask what to do. That is the skill.
 
-## 4. Step 2: pick your user, add two features
+## Step 2: pick your user, add two features
 
 Decide who your app is for, then ask the agent for two features that person would want. At least one must **save** something.
 Ideas: a budget traveler (price filters, a saved trip list), a host (compare my price to similar places), a reporter (which neighborhoods have the most listings), a group trip planner (vote on places).
 
-## 5. Step 3: one database challenge
+## Step 3: one database challenge
 
 Pick one and show it working:
 - **Fast search.** Add an index that your search uses. Show documents examined before and after (Atlas or `explain()`).
