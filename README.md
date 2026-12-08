@@ -3,30 +3,32 @@
 Build a working web app on 5,500 real Airbnb listings (photos, prices, reviews, neighborhoods).
 You bring the idea. An AI agent writes the code. Everything runs in your browser: nothing to install, no VPN.
 
-## 1. Open it (2 minutes)
+## 1. Get your own copy and a codespace
 
-1. **One person per team** clicks the green **Use this template** button at the upper right of this page, then **Create a new repository**. This makes your own copy of this starter for your group. Give it a name, make it **Public** (it goes on your resume), and click **Create repository**.
-2. That person adds teammates: on the new repository, **Settings > Collaborators > Add people**, using each teammate's GitHub username. Teammates accept the invitation from their email or github.com/notifications.
-3. **Everyone**, on the team repository: green **Code** button > **Codespaces** tab > **Create codespace**. VS Code opens in your browser. Wait until the terminal at the bottom finishes `npm install`. Each person gets their own codespace and works there.
+Goal: your team has its own copy of this repository, and you have it open in a GitHub Codespace (VS Code in your browser).
+- Use this repository as a template (button at the top of this page) to make your team's copy. Make it Public: it goes on your resume. Add your teammates as collaborators.
+- Open a codespace on your team's copy. It installs everything for you.
+- Teammate not here? Make your own copy for now and join the team copy later.
 
-Teammate not here yet? Start your own copy the same way (step 1) so you can do today's check-in; you can move your work to the team repository later.
+**Checkpoint:** VS Code is open in your browser and the terminal has finished `npm install`.
 
-**Working together:** each codespace is your own workspace. To share work, use **Source Control** (left bar): **Commit**, then **Sync Changes**. Sync before you start and after every feature. Split work by feature, so two people don't edit the same lines at once.
+## 2. Connect to the class database
 
-## 2. Connect (2 minutes)
+Goal: the app can reach the class MongoDB.
+- Copy `.env.example` to a new file named `.env`. Replace `PASSWORD` with the class password (Canvas, Course Schedule page) and fill in `TEAM` (for example `team07`).
+- Run `npm run check` in the terminal.
 
-1. In the file list, right-click `.env.example`, **Copy**, **Paste**, and rename the copy to `.env`.
-2. In `.env`, replace `PASSWORD` with the class password (Canvas, Course Schedule page), and put your team after `TEAM=` (for example `team07`). Save.
-3. In the terminal, run `npm run check`. Green **Connected** means you're ready. Red? Paste the message into the chat panel (step 3) and ask why.
+**Checkpoint:** green **Connected**, plus a list of collections.
 
-## 3. Step 1: the base app (10 minutes)
+## 3. Step 1: the base app
 
-Open the chat panel: press **Ctrl+Alt+I** (Mac: **Ctrl+Cmd+I**), or use the menu **☰ (top left) > View > Chat**. A box that says **Chat with Copilot** opens on the right side. If it asks you to sign in or enable Copilot, accept. Paste the prompt below into that box and press Enter. Copilot will create files and ask to run commands: click **Allow** or **Keep**. (If it only answers in text and changes no files, click the name next to the robot icon under the box and pick the option that edits files, such as Agent.)
+Goal: an AI agent builds your first page. Open Copilot's chat in VS Code and give it this prompt. Make sure it is allowed to edit files and run commands; if it only answers in text, ask it (or its settings) to act as an agent.
 
 > Look at a few real documents in sample_airbnb.listingsAndReviews first. Then build my app's first page: a search box for city or neighborhood, and the matching listings as cards with photo, name, price per night and rating. Start the server and tell me how to open it.
 
-A browser tab opens with your app (or open the **Ports** tab and click the globe next to 3000).
-**Screenshot it: that's your Check-in.**
+**Checkpoint:** your app's search page in a browser tab, showing real listings. **Screenshot it: that's your Check-in.**
+
+Stuck anywhere? Paste exactly what you see (the error, or a description of the screen) into the chat and ask what to do. That is the skill.
 
 ## 4. Step 2: pick your user, add two features
 
@@ -44,5 +46,5 @@ Pick one and show it working:
 
 - One feature at a time. When something breaks, paste the error into the chat.
 - When a number looks wrong, ask the agent which query produced it, then check it yourself.
-- Save and share often: **Source Control** (left bar) > message > **Commit** > **Sync Changes**.
+- Commit and sync often, so teammates get your work and you get theirs. Split work by feature.
 - Replace this README's top with your app's name, a one-line pitch, a screenshot, and your video link. That's your portfolio page.
