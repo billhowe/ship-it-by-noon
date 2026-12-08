@@ -14,7 +14,10 @@ They are not computer science majors. They bring the idea; you write the code.
   and the server runs the query and returns JSON.
 - Always pass user input as query parameters (SQL Server: `request.input(...)`; MongoDB: values in the filter
   object, never strings built into `$where` or eval). Never concatenate user input into a SQL string.
-- The server listens on `process.env.PORT || 3000`.
+- The server listens on `process.env.PORT || 3000`. When it starts, it prints a clickable link to the app:
+  in a Codespace that is `https://${CODESPACE_NAME}-3000.${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}`
+  (both are environment variables); otherwise `http://localhost:3000`. After you start the server, give the
+  student that link and tell them to click it.
 
 ## How to work
 1. Before writing code, look at the real data: run `npm run check`, and look at a few real records or rows
