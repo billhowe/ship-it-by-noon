@@ -80,5 +80,8 @@ app.get('/api/bookings/:listing_id', async (req, res) => {
   bookings = appDb.collection(`${TEAM}_bookings`);
   await bookings.createIndex({ listing_id: 1, night: 1 }, { unique: true });
   const port = process.env.PORT || 3000;
-  app.listen(port, () => console.log(`StayFinder running at http://localhost:${port}`));
+  const url = process.env.CODESPACE_NAME
+    ? `https://${process.env.CODESPACE_NAME}-${port}.${process.env.GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN}`
+    : `http://localhost:${port}`;
+  app.listen(port, () => console.log(`StayFinder is running. Open it here: ${url}`));
 })();
