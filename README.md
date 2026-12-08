@@ -12,7 +12,7 @@ Everyone: on your team's repository, click **Code > Codespaces > Create codespac
 ## 2. Connect (2 minutes)
 
 1. In the file list, right-click `.env.example`, **Copy**, **Paste**, and rename the copy to `.env`.
-2. Paste the class connection string from the Canvas Milestone 5 page after `MONGODB_URI=`, and your team after `TEAM=` (for example `team07`). Save.
+2. In `.env`, replace `PASSWORD` with the class password (Canvas, Course Schedule page), and put your team after `TEAM=` (for example `team07`). Save.
 3. In the terminal, run `npm run check`. Green **Connected** means you're ready. Red? Paste the message into Copilot Chat and ask why.
 
 ## 3. Step 1: the base app (10 minutes)
