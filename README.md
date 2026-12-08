@@ -5,10 +5,13 @@ You bring the idea. An AI agent writes the code. Everything runs in your browser
 
 ## 1. Open it (2 minutes)
 
-1. Make your own copy: open <https://github.com/new?template_name=ship-it-by-noon&template_owner=billhowe> (the same as the green **Use this template > Create a new repository** button at the top right of this page). Give it a name, make it **Public** (it goes on your resume), and click **Create repository**.
-2. On your new repository, click the green **Code** button > **Codespaces** tab > **Create codespace on final-app** (or on main). VS Code opens in your browser. Wait until the terminal at the bottom finishes `npm install`.
+1. **One person per team** clicks the green **Use this template** button at the upper right of this page, then **Create a new repository**. This makes your own copy of this starter for your group. Give it a name, make it **Public** (it goes on your resume), and click **Create repository**.
+2. That person adds teammates: on the new repository, **Settings > Collaborators > Add people**, using each teammate's GitHub username. Teammates accept the invitation from their email or github.com/notifications.
+3. **Everyone**, on the team repository: green **Code** button > **Codespaces** tab > **Create codespace**. VS Code opens in your browser. Wait until the terminal at the bottom finishes `npm install`. Each person gets their own codespace and works there.
 
-Later, your team picks one teammate's repository as the team repository: that person adds the others under **Settings > Collaborators**.
+Teammate not here yet? Start your own copy the same way (step 1) so you can do today's check-in; you can move your work to the team repository later.
+
+**Working together:** each codespace is your own workspace. To share work, use **Source Control** (left bar): **Commit**, then **Sync Changes**. Sync before you start and after every feature. Split work by feature, so two people don't edit the same lines at once.
 
 ## 2. Connect (2 minutes)
 
@@ -41,5 +44,5 @@ Pick one and show it working:
 
 - One feature at a time. When something breaks, paste the error into the chat.
 - When a number looks wrong, ask the agent which query produced it, then check it yourself.
-- Save often: **Source Control** (left bar) > message > **Commit** > **Sync Changes**.
+- Save and share often: **Source Control** (left bar) > message > **Commit** > **Sync Changes**.
 - Replace this README's top with your app's name, a one-line pitch, a screenshot, and your video link. That's your portfolio page.
