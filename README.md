@@ -7,42 +7,34 @@ You bring the idea. An AI agent writes the code. Everything runs in your browser
 
 | | Who | Due | What |
 |---|---|---|---|
-| **Check-in: First win** (1 pt) | each student | Tuesday, December 8, 11:59 pm | a screenshot at Checkpoint 4: your page showing real listings |
+| **Check-in: First win** (1 pt) | each student | Tuesday, December 8, 11:59 pm | a screenshot of your page showing real listings |
 | **Milestone 5** (10 pts) | one per team | Wednesday, December 16, 11:59 pm | a 3 to 5 minute video (every member speaks) + your public repository link |
 
 The video shows: the base app (2 pts), your user and two features (3 pts), your database challenge (3 pts), and building with AI: one prompt that worked, one thing the AI got wrong, how you caught it (2 pts). Full rubric on Canvas.
 
-## Step 1 (today, on your own): the base app, in four checkpoints
+## Step 1 (today, on your own): the base app
 
-### Checkpoint 1: your own copy, open in a Codespace
+You do three things. The AI agent does the rest.
 
-**What's happening.** This repository is a starter: AI rules, a connection check, and no app yet. *Use this template* (green button, upper right of this page) makes your own copy on GitHub, which becomes your team's project and your portfolio piece. Make it Public and add teammates as collaborators (Settings > Collaborators). A *Codespace* is a computer that GitHub runs for you in the cloud; GitHub shows it to you as VS Code inside a browser tab. Node, the MongoDB driver and Copilot are already installed there, so nothing gets installed on your laptop. On your copy, open one with **Code > Codespaces > Create codespace**. (Prefer your own desktop VS Code? Clone your copy and run `npm install`; you need Node installed.)
+**1. Open it.** Click **[Open in a codespace](https://codespaces.new/billhowe/ship-it-by-noon)**, then **Create codespace**.
+*What's happening:* GitHub starts a computer for you in the cloud and shows it as VS Code in a browser tab. Node, the database driver and Copilot are already installed, so nothing goes on your laptop.
+**You should see:** VS Code in a browser tab, with a box that says "Chat with Copilot". (Close any other pop-ups.) Tip: in that box, set the permissions picker to **Allow all** so the agent doesn't stop to ask before every command.
 
-**You should see:** a browser tab that looks like VS Code, with this project's files on the left and a terminal at the bottom that has finished `npm install`.
+**2. Ask the agent to set up and build.** Paste this into the Copilot chat box and press Enter:
 
-### Checkpoint 2: connected to the database
+> Set up this project for me: ask me for the class password and put it in .env, set TEAM to my team (ask me), and run npm run check to make sure you can reach the database. Then look at a few real documents in sample_airbnb.listingsAndReviews and build my first page: a search box for city or neighborhood, showing the matching listings as cards with photo, name, price per night and rating. Start the app and tell me how to open it.
 
-**What's happening.** Your app needs an address and a password to reach the class MongoDB, which holds the Airbnb listings. The address is already in `.env.example`; the password is not, because this repository is public. You copy `.env.example` to a new file named `.env` and put the password in it (Canvas, Course Schedule page). `.env` never goes to GitHub (`.gitignore` blocks it). Also set `TEAM` (for example `team07`): anything your app saves goes into collections with that prefix. Then `npm run check` in the terminal tries the connection and lists what it finds.
+*What's happening:* Copilot works as an agent: it reads the files here, writes new ones and runs commands, following the rules in `AGENTS.md`. The password goes in `.env`, which never goes to GitHub. The app it builds has three parts: a web page, a small server that runs the database queries, and the class MongoDB with 5,500 Airbnb listings.
+**You should see:** the agent asking for the password (it's on the Canvas Course Schedule page), then saying it connected, then new files appearing on the left. Approve what it asks to do.
 
-**You should see:** green **Connected to MongoDB database "sample_airbnb"** and `listingsAndReviews: 5555 documents`.
+**3. Open your app.** The agent gives you a link ending in `.app.github.dev`. Open it in a regular browser tab (not VS Code's preview pane). No link? Ask the agent "give me the https link to my app".
+**You should see:** your own search page; search "Porto" and real listings appear. **Screenshot it: that's today's Check-in.**
 
-### Checkpoint 3: the AI is building your app
+**Then, on your own:** scout ideas for your team. Pick a user for an app on these listings, write 3 rules for that user in plain English (what counts as "cheap", "popular", "available"?), and ask the agent to build one feature for them.
 
-**What's happening.** Copilot's chat (in VS Code's side panel) can act as an *agent*: it reads your files, writes new ones and runs commands. It follows the rules in `AGENTS.md`: a small Node server that runs the database queries, a plain web page that asks the server for data, never passwords in code. Paste this prompt and accept what it asks to do. If it only answers in text, ask it to make the changes itself.
+**Later, as a team:** one person asks the agent "publish this project to a new public repository on my GitHub and add my teammates as collaborators". That repository is your team project and your portfolio piece.
 
-> Look at a few real documents in sample_airbnb.listingsAndReviews first. Then build my app's first page: a search box for city or neighborhood, and the matching listings as cards with photo, name, price per night and rating. Start the server and tell me how to open it.
-
-**You should see:** new files appearing in the file list (for example `server.js` and `public/index.html`).
-
-### Checkpoint 4: your app shows real listings
-
-**What's happening.** The agent starts your server inside the Codespace. Your browser loads the page, the page asks your server for listings, your server asks MongoDB, and the results come back as cards. That is the whole three-part architecture: page, server, database.
-
-**You should see:** your own search page in a browser tab; search "Porto" and real listings appear. **Screenshot it: that's today's Check-in.**
-
-**After your screenshot (today, on your own):** scout ideas for your team. Pick a user for an app on these listings, write 3 rules for that user in plain English (what counts as "cheap", "popular", "available"?), and ask the agent to build one feature for them on your copy. Bring the best ideas to your team.
-
-Stuck anywhere? Paste exactly what you see (the error, or a description of the screen) into the chat and ask what to do.
+Stuck anywhere? Tell the agent exactly what you see and ask what to do.
 
 ## Step 2: pick your user, add two features
 
