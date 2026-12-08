@@ -20,6 +20,7 @@
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:20px; }
   .card { background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,.08); display:flex; flex-direction:column; }
   .card img { width:100%; height:170px; object-fit:cover; background:#ddd; }
+  .ph { height:170px; display:flex; align-items:flex-end; padding:12px; color:#fff; font-weight:700; font-size:20px; }
   .body { padding:12px 14px; display:flex; flex-direction:column; gap:4px; flex:1; }
   .name { font-weight:600; }
   .meta { color:var(--muted); font-size:13px; }
@@ -81,7 +82,15 @@ function render(rows, savedView) {
             <button class="act-book">Book</button>
           </span></div>
       </div>`;
-    div.querySelector('img').onerror = e => { e.target.style.visibility = 'hidden'; };
+    div.querySelector('img').onerror = e => {
+      // Many photo links in this 2019 dataset no longer work: show a colored tile instead.
+      const ph = document.createElement('div');
+      ph.className = 'ph';
+      const hue = [...String(l.id)].reduce((a, c) => a + c.charCodeAt(0), 0) % 360;
+      ph.style.background = `linear-gradient(135deg, hsl(${hue},55%,62%), hsl(${(hue + 40) % 360},55%,48%))`;
+      ph.textContent = l.city || '';
+      e.target.replaceWith(ph);
+    };
     div.querySelector('.act-save').onclick = () => savedView ? unsave(l.id) : save(l.id);
     div.querySelector('.act-book').onclick = () => openBook(l);
     grid.appendChild(div);
