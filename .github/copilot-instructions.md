@@ -25,7 +25,8 @@ They are not computer science majors. They bring the idea; you write the code.
    (default `info430_apps`). Every collection the app creates there must start with the `TEAM` value
    from `.env` (for example `team07_bookings`). Never drop or change other teams' collections.
    To index listings, first copy them into the team's own collection with an aggregation ending in
-   `$out` (for example `team07_listings`), then index the copy.
+   `$out` (for example `team07_listings`), then index the copy. The cluster is small: `$project` only the
+   fields the app needs (never `reviews`), so a copy stays under a few MB.
    In sample_airbnb, `price` is a Decimal128: convert it before doing math or showing it.
 4. When you finish, explain in plain words what you changed, which query each page runs, and how
    the student can check one number by hand.
