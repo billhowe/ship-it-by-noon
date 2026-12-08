@@ -17,11 +17,11 @@ Teammate not here yet? Start your own copy the same way (step 1) so you can do t
 
 1. In the file list, right-click `.env.example`, **Copy**, **Paste**, and rename the copy to `.env`.
 2. In `.env`, replace `PASSWORD` with the class password (Canvas, Course Schedule page), and put your team after `TEAM=` (for example `team07`). Save.
-3. In the terminal, run `npm run check`. Green **Connected** means you're ready. Red? Paste the message into Copilot Chat and ask why.
+3. In the terminal, run `npm run check`. Green **Connected** means you're ready. Red? Paste the message into the chat panel (step 3) and ask why.
 
 ## 3. Step 1: the base app (10 minutes)
 
-Open **Copilot Chat** (chat icon at the top), set the mode to **Agent**, and paste:
+Open the chat panel: press **Ctrl+Alt+I** (Mac: **Ctrl+Cmd+I**), or use the menu **☰ (top left) > View > Chat**. A chat box opens on the right side. Under the box, find the mode dropdown (it may say Ask or Edit) and set it to **Agent**, so the AI can create files and run commands. If it asks you to sign in or enable Copilot, accept. Then paste:
 
 > Look at a few real documents in sample_airbnb.listingsAndReviews first. Then build my app's first page: a search box for city or neighborhood, and the matching listings as cards with photo, name, price per night and rating. Start the server and tell me how to open it.
 
