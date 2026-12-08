@@ -21,11 +21,11 @@ Teammate not here yet? Start your own copy the same way (step 1) so you can do t
 
 ## 3. Step 1: the base app (10 minutes)
 
-Open the chat panel: press **Ctrl+Alt+I** (Mac: **Ctrl+Cmd+I**), or use the menu **☰ (top left) > View > Chat**. A chat box opens on the right side. Under the box, find the mode dropdown (it may say Ask or Edit) and set it to **Agent**, so the AI can create files and run commands. If it asks you to sign in or enable Copilot, accept. Then paste:
+Open the chat panel: press **Ctrl+Alt+I** (Mac: **Ctrl+Cmd+I**), or use the menu **☰ (top left) > View > Chat**. A box that says **Chat with Copilot** opens on the right side. If it asks you to sign in or enable Copilot, accept. Paste the prompt below into that box and press Enter. Copilot will create files and ask to run commands: click **Allow** or **Keep**. (If it only answers in text and changes no files, click the name next to the robot icon under the box and pick the option that edits files, such as Agent.)
 
 > Look at a few real documents in sample_airbnb.listingsAndReviews first. Then build my app's first page: a search box for city or neighborhood, and the matching listings as cards with photo, name, price per night and rating. Start the server and tell me how to open it.
 
-Click **Allow** / **Keep** when it asks. A browser tab opens with your app (or open the **Ports** tab and click the globe next to 3000).
+A browser tab opens with your app (or open the **Ports** tab and click the globe next to 3000).
 **Screenshot it: that's your Check-in.**
 
 ## 4. Step 2: pick your user, add two features
