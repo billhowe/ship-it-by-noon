@@ -7,39 +7,42 @@ You bring the idea. An AI agent writes the code. Everything runs in your browser
 
 | | Who | Due | What |
 |---|---|---|---|
-| **Check-in: First win** (1 pt) | each student | Tuesday, December 8, 11:59 pm | a screenshot of your Step 1 page showing real listings |
+| **Check-in: First win** (1 pt) | each student | Tuesday, December 8, 11:59 pm | a screenshot at Checkpoint 4: your page showing real listings |
 | **Milestone 5** (10 pts) | one per team | Wednesday, December 16, 11:59 pm | a 3 to 5 minute video (every member speaks) + your public repository link |
 
 The video shows: the base app (2 pts), your user and two features (3 pts), your database challenge (3 pts), and building with AI: one prompt that worked, one thing the AI got wrong, how you caught it (2 pts). Full rubric on Canvas.
 
-## Setup A: get your own copy and a codespace
+## Step 1 (today, on your own): the base app, in four checkpoints
 
-Goal: your team has its own copy of this repository, and you have it open in a GitHub Codespace (VS Code in your browser).
-- Use this repository as a template (button at the top of this page) to make your team's copy. Make it Public: it goes on your resume. Add your teammates as collaborators.
-- Open a codespace on your team's copy. It installs everything for you.
-- Teammate not here? Make your own copy for now and join the team copy later.
+### Checkpoint 1: your own copy, open in a Codespace
 
-**Checkpoint:** VS Code is open in your browser and the terminal has finished `npm install`.
+**What's happening.** This repository is a starter: AI rules, a connection check, and no app yet. *Use this template* (green button, upper right of this page) makes your own copy on GitHub, which becomes your team's project and your portfolio piece. Make it Public and add teammates as collaborators (Settings > Collaborators). A *Codespace* is a computer that GitHub runs for you in the cloud; GitHub shows it to you as VS Code inside a browser tab. Node, the MongoDB driver and Copilot are already installed there, so nothing gets installed on your laptop. On your copy, open one with **Code > Codespaces > Create codespace**. (Prefer your own desktop VS Code? Clone your copy and run `npm install`; you need Node installed.)
 
-## Setup B: connect to the class database
+**You should see:** a browser tab that looks like VS Code, with this project's files on the left and a terminal at the bottom that has finished `npm install`.
 
-Goal: the app can reach the class MongoDB.
-- Copy `.env.example` to a new file named `.env`. Replace `PASSWORD` with the class password (Canvas, Course Schedule page) and fill in `TEAM` (for example `team07`).
-- Run `npm run check` in the terminal.
+### Checkpoint 2: connected to the database
 
-**Checkpoint:** green **Connected**, plus a list of collections.
+**What's happening.** Your app needs an address and a password to reach the class MongoDB, which holds the Airbnb listings. The address is already in `.env.example`; the password is not, because this repository is public. You copy `.env.example` to a new file named `.env` and put the password in it (Canvas, Course Schedule page). `.env` never goes to GitHub (`.gitignore` blocks it). Also set `TEAM` (for example `team07`): anything your app saves goes into collections with that prefix. Then `npm run check` in the terminal tries the connection and lists what it finds.
 
-## Step 1: the base app
+**You should see:** green **Connected to MongoDB database "sample_airbnb"** and `listingsAndReviews: 5555 documents`.
 
-Goal: an AI agent builds your first page. Open Copilot's chat in VS Code and give it this prompt. Make sure it is allowed to edit files and run commands; if it only answers in text, ask it (or its settings) to act as an agent.
+### Checkpoint 3: the AI is building your app
+
+**What's happening.** Copilot's chat (in VS Code's side panel) can act as an *agent*: it reads your files, writes new ones and runs commands. It follows the rules in `AGENTS.md`: a small Node server that runs the database queries, a plain web page that asks the server for data, never passwords in code. Paste this prompt and accept what it asks to do. If it only answers in text, ask it to make the changes itself.
 
 > Look at a few real documents in sample_airbnb.listingsAndReviews first. Then build my app's first page: a search box for city or neighborhood, and the matching listings as cards with photo, name, price per night and rating. Start the server and tell me how to open it.
 
-**Checkpoint:** your app's search page in a browser tab, showing real listings. **Screenshot it: that's your Check-in.**
+**You should see:** new files appearing in the file list (for example `server.js` and `public/index.html`).
+
+### Checkpoint 4: your app shows real listings
+
+**What's happening.** The agent starts your server inside the Codespace. Your browser loads the page, the page asks your server for listings, your server asks MongoDB, and the results come back as cards. That is the whole three-part architecture: page, server, database.
+
+**You should see:** your own search page in a browser tab; search "Porto" and real listings appear. **Screenshot it: that's today's Check-in.**
 
 **After your screenshot (today, on your own):** scout ideas for your team. Pick a user for an app on these listings, write 3 rules for that user in plain English (what counts as "cheap", "popular", "available"?), and ask the agent to build one feature for them on your copy. Bring the best ideas to your team.
 
-Stuck anywhere? Paste exactly what you see (the error, or a description of the screen) into the chat and ask what to do. That is the skill.
+Stuck anywhere? Paste exactly what you see (the error, or a description of the screen) into the chat and ask what to do.
 
 ## Step 2: pick your user, add two features
 
