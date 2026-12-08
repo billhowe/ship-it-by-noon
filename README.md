@@ -37,6 +37,8 @@ Goal: an AI agent builds your first page. Open Copilot's chat in VS Code and giv
 
 **Checkpoint:** your app's search page in a browser tab, showing real listings. **Screenshot it: that's your Check-in.**
 
+**After your screenshot (today, on your own):** scout ideas for your team. Pick a user for an app on these listings, write 3 rules for that user in plain English (what counts as "cheap", "popular", "available"?), and ask the agent to build one feature for them on your copy. Bring the best ideas to your team.
+
 Stuck anywhere? Paste exactly what you see (the error, or a description of the screen) into the chat and ask what to do. That is the skill.
 
 ## Step 2: pick your user, add two features
