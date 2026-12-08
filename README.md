@@ -3,6 +3,15 @@
 Build a working web app on 5,500 real Airbnb listings (photos, prices, reviews, neighborhoods).
 You bring the idea. An AI agent writes the code. Everything runs in your browser: nothing to install, no VPN.
 
+## What you turn in
+
+| | Who | Due | What |
+|---|---|---|---|
+| **Check-in: First win** (1 pt) | each student | Tuesday, December 8, 11:59 pm | a screenshot of your Step 1 page showing real listings |
+| **Milestone 5** (10 pts) | one per team | Wednesday, December 16, 11:59 pm | a 3 to 5 minute video (every member speaks) + your public repository link |
+
+The video shows: the base app (2 pts), your user and two features (3 pts), your database challenge (3 pts), and building with AI: one prompt that worked, one thing the AI got wrong, how you caught it (2 pts). Full rubric on Canvas.
+
 ## Setup A: get your own copy and a codespace
 
 Goal: your team has its own copy of this repository, and you have it open in a GitHub Codespace (VS Code in your browser).
