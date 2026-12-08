@@ -5,9 +5,10 @@ You bring the idea. An AI agent writes the code. Everything runs in your browser
 
 ## 1. Open it (2 minutes)
 
-One teammate: click **Use this template > Create a new repository**. Make it **Public** (it goes on your resume). Then **Settings > Collaborators** and add your teammates.
+1. Make your own copy: open <https://github.com/new?template_name=ship-it-by-noon&template_owner=billhowe> (the same as the green **Use this template > Create a new repository** button at the top right of this page). Give it a name, make it **Public** (it goes on your resume), and click **Create repository**.
+2. On your new repository, click the green **Code** button > **Codespaces** tab > **Create codespace on final-app** (or on main). VS Code opens in your browser. Wait until the terminal at the bottom finishes `npm install`.
 
-Everyone: on your team's repository, click **Code > Codespaces > Create codespace on main**. VS Code opens in your browser. Wait until the terminal at the bottom finishes `npm install`.
+Later, your team picks one teammate's repository as the team repository: that person adds the others under **Settings > Collaborators**.
 
 ## 2. Connect (2 minutes)
 
